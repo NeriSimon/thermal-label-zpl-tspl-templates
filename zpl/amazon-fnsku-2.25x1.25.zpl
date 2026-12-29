@@ -1,0 +1,11 @@
+^XA
+^CI28
+^PW457
+^LL254
+^LH0,0
+^BY2,2,105
+^FO42,24^BCN,105,Y,N,N^FDX002AB123CD^FS
+^FO24,162^A0N,24,22^FB409,2,4,L,0^FDWireless Ergonomic Mouse — Matte Black\&Condition: New^FS
+^FO24,218^A0N,18,18^FB409,1,0,R,0^FDThermalLabelStudio.com^FS
+^PQ1,0,1,Y
+^XZ
